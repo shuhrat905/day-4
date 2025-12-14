@@ -1,0 +1,127 @@
+*{
+    box-sizing: border-box;
+}
+html{
+    text-align: center;
+    font-family: Arial, Helvetica, sans-serif;
+
+}
+nav{
+    position: fixed;
+    top: 0;
+    background-color: grey;
+    width: 100%;
+    padding:25px;
+    border-bottom: 2px solid black;
+}
+
+nav a {
+    text-decoration: none;
+    color: white;
+    margin: 0 20px;
+}
+
+nav a:hover {
+    color: black;
+}
+
+nav a:active{
+    color: red;
+}
+
+header{
+    padding-top: 100px;
+}
+
+h1{
+    margin: 100px;
+    font-size: 3.75rem;
+    font-weight: bold;
+    line-height: 1.2em;
+}
+
+h1 + p{
+    width: 800px;
+    margin:35px auto;
+}
+
+#cta-buttom{
+    text-decoration: none;
+    text-transform: uppercase;
+    background: linear-gradient(to right,  #d786ff, #722cff);
+    display: inline-block;
+    padding: 1em 3em;
+    font-weight: 600;
+    border-radius: 1000px;
+    transition: 150ms ease;
+}
+#cta-buttom:hover{
+   scale: 1.1;
+}
+
+.video-player{
+    margin-top: 30px;
+   width: min(1100px, 100%);
+   aspect-ratio: 16/9;
+   border-radius: 15px;
+}
+
+.prodeucts-section{
+    margin-top: 30px;
+}
+
+.item{
+    width: 300px;
+    display: inline-block;
+    margin: 0 20xp;
+    margin: 20px;
+    height: 300px;
+    align-content: center;
+    padding: 20px;
+    border-radius: 30px;
+}
+
+.item > h2{
+    margin-bottom: 10px;
+}
+
+.item:first-child{
+    border: 1px solid black;
+}
+
+.item:nth-child(2){
+    background-color: #722cff;
+    color: white;
+}
+
+.item:last-child{
+    background-color: black;
+     color: white;
+}
+
+form{
+    margin-top: 30px;
+}
+
+input{
+    display: block;
+    margin: 0 auto;
+    margin-bottom: 15px;
+    font: inherit;
+    border-radius: 30px;
+}
+input[type="text"],input[type="password"]{
+    padding:5px 20px;
+    width: 400px;
+    height: 50px;
+    border: none;
+    background-color: white;
+}
+
+input[type="submit"]{
+    width: 200px;
+    padding:10px;
+    background-color: rgb(16, 16, 167);
+    color: white;
+    font-weight: 600;
+}
